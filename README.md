@@ -25,10 +25,42 @@ A simple Python-based quiz application built for beginners to practice programmi
 
 
 \---
+# Quiz Application (Python + Tkinter)
+
+A simple interactive Quiz App built using Python and Tkinter GUI.
+
+---
+
+## Features
+- Console-based quiz
+- GUI quiz using Tkinter
+- Multiple-choice questions
+- Score tracking
+- Final result display
+
+---
+
+## GUI Preview
+
+![Quiz GUI](screenshots/gui-quiz.png)
+
+---
+
+## Tech Stack
+- Python
+- Tkinter
+
+---
+
+## How to Run
+
+### Console version:
+```bash
+python quiz_app.py
 
 
 
-\## 🛠️ Tech Stack
+\## Tech Stack
 
 \- Python
 
